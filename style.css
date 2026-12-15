@@ -68,3 +68,19 @@ main li::marker{color:var(--teal)}
 .cta a{font:600 .95rem var(--sans);padding:.65rem 1.1rem;border-radius:4px;text-decoration:none;border:2px solid var(--accent);color:var(--accent)}
 .cta a:first-child{background:var(--accent);color:var(--bg)}
 .cta a:hover{filter:brightness(1.12)}
+
+/* Home page */
+.hero-photo{width:300px;max-width:42%;margin:.4rem 0 1.4rem 2.4rem;box-shadow:12px 12px 0 var(--gold)}
+.hero-photo figcaption{background:var(--side);color:var(--side-ink);font:500 .8rem/1.4 var(--sans);padding:.55rem .8rem}
+.status{display:flex;align-items:center;gap:.7rem;margin:0 0 2rem;padding:.8rem 1.1rem;background:var(--tint);border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:0 6px 6px 0;font:500 .95rem/1.45 var(--sans)}
+.status b{color:var(--teal)}
+.intro p{margin:0 0 1.15rem}
+.intro p:first-of-type{font-size:1.28rem;line-height:1.6}
+.glance{clear:both;margin-top:3rem}
+.glance td:first-child{width:13rem}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 1rem}
+.tags li{margin:0;padding:.3rem .8rem;font:500 .88rem var(--sans);background:var(--tint);border:1px solid var(--line);border-radius:99px}
+.contact-strip{margin-top:2.5rem;padding:1.4rem 1.5rem;background:var(--side);color:var(--side-ink);border-radius:8px;font:1rem/1.6 var(--sans)}
+.contact-strip h3{color:#fff;border:0;padding:0;margin:0 0 .4rem;font-family:var(--serif)}
+.contact-strip a{color:var(--gold)}
+@media(max-width:900px){.hero-photo{float:none;width:240px;max-width:100%;margin:0 0 1.8rem;box-shadow:8px 8px 0 var(--gold)}}
